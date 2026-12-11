@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+bin/
+*.launch
+.settings/
+.project
+.classpath
+.metadata/
+
+# VS Code
+.vscode/
+
+# Minecraft 运行目录
+run/
+run-data/
+
+# 本地编译依赖：TACZ jar 等第三方 MOD 不随仓库分发
+libs/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini

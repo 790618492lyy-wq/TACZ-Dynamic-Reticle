@@ -1,0 +1,27 @@
+{
+  "bf6_hit": {
+    "subtitle": "tacz_dynamic_reticle.subtitle.bf6_hit",
+    "sounds": [
+      { "name": "bf6/hit1", "stream": false },
+      { "name": "bf6/hit2", "stream": false }
+    ]
+  },
+  "bf6_head": {
+    "subtitle": "tacz_dynamic_reticle.subtitle.bf6_head",
+    "sounds": [
+      { "name": "bf6/head", "stream": false }
+    ]
+  },
+  "bf6_kill": {
+    "subtitle": "tacz_dynamic_reticle.subtitle.bf6_kill",
+    "sounds": [
+      { "name": "bf6/kill", "stream": false }
+    ]
+  },
+  "bf6_kill_head": {
+    "subtitle": "tacz_dynamic_reticle.subtitle.bf6_kill_head",
+    "sounds": [
+      { "name": "bf6/killhead", "stream": false }
+    ]
+  }
+}

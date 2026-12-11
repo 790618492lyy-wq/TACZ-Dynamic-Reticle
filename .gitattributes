@@ -1,0 +1,15 @@
+# 换行统一：文本一律 LF，Windows 脚本保持 CRLF
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+
+# 二进制文件不做换行转换
+*.jar binary
+*.png binary
+*.ogg binary
+*.wav binary
+
+# Forge 生成文件，始终 LF
+src/generated/**/.cache/cache text eol=lf
+src/generated/**/*.json text eol=lf
