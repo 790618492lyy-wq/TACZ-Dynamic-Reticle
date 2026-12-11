@@ -13,6 +13,19 @@ TACZ Dynamic Reticle（TDR）是 [TACZ — Timeless and Classics Zero](https://g
 它不替换 TACZ 的枪械渲染，也不修改 TACZ 的任何游戏数据——只读取散射与后坐状态，
 因此可以随时装卸，装上去就能用。
 
+## 下载
+
+- **GitHub Releases** → [最新版本](https://github.com/790618492lyy-wq/TACZ-Dynamic-Reticle/releases/latest)
+- **CurseForge** → [TACZ Dynamic Reticle](https://www.curseforge.com/minecraft/mc-mods/tacz-dynamic-reticle)
+
+装上就能用，只需把 jar 丢进 `mods/`：
+
+| 需要 | 版本 |
+|---|---|
+| Minecraft | 1.20.1 |
+| Forge | 47.4.20+ |
+| **TACZ** | **1.1.5+（必需）** |
+
 ## 效果展示
 
 ### 击杀反馈
