@@ -13,6 +13,36 @@ TACZ Dynamic Reticle（TDR）是 [TACZ — Timeless and Classics Zero](https://g
 它不替换 TACZ 的枪械渲染，也不修改 TACZ 的任何游戏数据——只读取散射与后坐状态，
 因此可以随时装卸，装上去就能用。
 
+## 效果展示
+
+### 击杀反馈
+
+两个预设、腰射与瞄准各一段（GIF，1280×720 / 30fps，保持原始参数）：
+
+| BF6 贴图 · 腰射 | BF6 贴图 · 瞄准 |
+|---|---|
+| <img src="docs/media/13-kill-bf6-hip.gif" width="420" alt="BF6 preset, hip fire"> | <img src="docs/media/12-kill-bf6-ads.gif" width="420" alt="BF6 preset, ADS"> |
+| **矢量 · 腰射** | **矢量 · 瞄准** |
+| <img src="docs/media/11-kill-vector-hip.gif" width="420" alt="Vector preset, hip fire"> | <img src="docs/media/10-kill-vector-ads.gif" width="420" alt="Vector preset, ADS"> |
+
+### 命中反馈
+
+| 爆头 · 腰射 | 非爆头 · 腰射 |
+|---|---|
+| <img src="docs/media/15-hit-headshot-hip.gif" width="420" alt="Headshot hit, hip fire"> | <img src="docs/media/17-hit-bodyshot-hip.gif" width="420" alt="Body hit, hip fire"> |
+| **爆头 · 瞄准** | **非爆头 · 瞄准** |
+| <img src="docs/media/14-hit-headshot-ads.gif" width="420" alt="Headshot hit, ADS"> | <img src="docs/media/16-hit-bodyshot-ads.gif" width="420" alt="Body hit, ADS"> |
+
+### 各枪械的准星
+
+准星间距随枪械类型的基底值、移动、散射与连发实时变化。同一套参数下，不同类型武器的静态间距并不相同。
+
+| 手枪 | 步枪 | 机枪 | 霰弹枪 |
+|---|---|---|---|
+| <img src="docs/media/01-pistol.png" width="200" alt="Pistol crosshair"> | <img src="docs/media/03-rifle.png" width="200" alt="Rifle crosshair"> | <img src="docs/media/04-lmg.png" width="200" alt="LMG crosshair"> | <img src="docs/media/05-shotgun.png" width="200" alt="Shotgun crosshair"> |
+| **狙击枪** | **精准步枪** | **重型武器** | **手枪（另一型号）** |
+| <img src="docs/media/06-sniper.png" width="200" alt="Sniper crosshair"> | <img src="docs/media/07-marksman.png" width="200" alt="Marksman crosshair"> | <img src="docs/media/08-launcher.png" width="200" alt="Heavy weapon crosshair"> | <img src="docs/media/02-pistol-alt.png" width="200" alt="Alt pistol crosshair"> |
+
 ## 特性
 
 ### 动态准星

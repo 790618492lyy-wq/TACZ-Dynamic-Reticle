@@ -32,3 +32,6 @@ libs/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 构建产物 / 待发布文件
+dist/
